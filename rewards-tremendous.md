@@ -42,7 +42,19 @@ Click **Manage Rewards** to open the catalog:
 
 Each product defines which countries, currencies, and value ranges it supports. Panelists are only shown rewards matching their local currency.
 
-The catalog refreshes automatically once a day. If Tremendous retires a product, the related rewards are removed from your offering automatically.
+#### Catalog Updates
+
+Tremendous can change its catalog at any time, for example by changing the values of a product or by retiring it. Sample Ninja downloads the catalog again once a day and checks every reward you offer against it. You can also run the same update at any time with the refresh button in the catalog dialog.
+
+When a value you offer is **no longer available**, the product is no longer offered in the currency of the reward, or Tremendous retires the product:
+
+- The reward is hidden from your panelists, so nobody can redeem it.
+- The reward stays in your list with the **EXPIRED** label. Hover over the label to see why and what Tremendous offers now.
+- Users with the **Rewards Manager** role receive a notification in the app and by email.
+
+To keep offering the product, delete the expired value and add one that Tremendous still offers. If Tremendous makes the value available again, the reward becomes visible to panelists automatically, unless you had hidden it yourself.
+
+When the values of a product **change but the values you offer are still valid**, your rewards stay as they are. Users with the **Rewards Manager** role receive a notification that lists the new values, so you can decide whether to add new ones.
 
 #### How Redemptions Work
 
