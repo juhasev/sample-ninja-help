@@ -31,7 +31,7 @@ Each card in the catalog comes with the amounts Virtual Incentives accepts for i
 
 Virtual Incentives can change the amounts of a card at any time, for example by raising the minimum value. Sample Ninja downloads your catalog again once a day and checks every reward you offer against it. You can also run the same update at any time with the **Reload catalog** button in **Manage Rewards**.
 
-When an amount you offer is **no longer available**, or Virtual Incentives removes the card from your catalog:
+When an amount you offer is **no longer available**, Virtual Incentives no longer offers the card in the currency of your reward, or Virtual Incentives removes the card from your catalog:
 
 - The reward is hidden from your panelists, so nobody can redeem it.
 - The reward stays in your list with the **EXPIRED** label. Hover over the label to see what Virtual Incentives offers now.
@@ -41,7 +41,13 @@ To keep offering the card, delete the expired amount and add one that Virtual In
 
 When the amounts of a card **change but the amounts you offer are still valid** (for example a card moves from fixed values to a range), your rewards stay as they are. Users with the **Rewards Manager** role receive a notification that lists the new amounts, so you can decide whether to add new values.
 
-> A redemption that is waiting for approval when its amount stops being available is marked as failed when it is processed, and no order is placed with Virtual Incentives.
+> A redemption that is waiting for approval when its reward stops being available is marked as failed when it is processed, the points are refunded, and no order is placed with Virtual Incentives. The exception is a redemption for which Virtual Incentives already holds an order from an earlier attempt: that order is recorded and the points are not refunded.
+
+#### Soft-Failed Redemptions
+
+When Virtual Incentives cannot place an order for a reason that has nothing to do with the panelist (for example an empty balance, an IP address that is not whitelisted, or an outage), the redemption is **soft-failed**. The panelist keeps the redemption and the points are not refunded. You can retry the redemption or fail and refund it in the **HISTORY** tab of **Redemptions**. See the Redemptions help for how both actions work.
+
+> Before any refund, Sample Ninja asks Virtual Incentives whether it holds an order for the redemption. If Virtual Incentives holds an order that can still pay out, or cannot be reached, the points are not refunded.
 
 #### W9 / 1099 Tax Reporting
 

@@ -33,6 +33,15 @@ View historical approvals data and monitor partner statuses.
 
 > If you mouse over the **info** icon, you will see a popup that contains any reward partner-supplied data. This data varies by vendor but can be useful for troubleshooting purposes. Click on the icon to copy all the data.
 
+#### Soft-failed redemptions
+
+A redemption shows **SOFT FAILED** when the reward partner could not place the order for a reason that has nothing to do with the panelist, for example an empty balance or an outage. The points are not refunded and the redemption waits for you. Hover over the label to see the category and the reason. Two actions are available for Tango Card, Tremendous and Virtual Incentives:
+
+- **Retry** sends the redemption to the partner again. If the partner already holds an order for it from an earlier attempt, Sample Ninja records that order and does not place a second one. This also works when the reward has since expired or been removed, or the panelist has unsubscribed.
+- **Fail and refund** fails the redemption and returns the points to the panelist. Sample Ninja first asks the partner whether it holds an order for the redemption. If the partner holds an order that can still be delivered, or the partner cannot be reached, the refund is refused and the message tells you why.
+
+> If a refund is refused because the partner holds an order, use **Retry** to record the reward as delivered, or cancel the order with the partner first. This keeps you from paying for a reward and refunding its points.
+
 #### Tango Card statuses
 
 **COMPLETE** Transaction was completed
