@@ -13,7 +13,21 @@ Emails can bounce for multiple reasons. This section gives you detailed informat
 
 All panelists with **Permanent** bounces are automatically unsubscribed from the panel. This is because if you keep sending emails to the bounced email addresses, your email reputation will worsen. Permanent bounces are normal, but should be way under < 1%. 
 
-> The sampling engine will stop automatically if you exceed a 7% bounce rate. You must contact support@sampleninja.io and talk with us.
+### Bounce limit
+
+**Sample Ninja** stops sending sample to the project when too many invitations bounce permanently.
+
+- The limit is **20%** permanent bounces of the invitations sent.
+- The limit is checked only after the project has sent more than **1,000** invitations. A small project can't hit it.
+- **Transient** and **Undetermined** bounces do not count towards the limit.
+
+When the limit is exceeded:
+
+- No more invitations are sent. The project stays **Online** so that anybody already invited can still finish the survey.
+- The **Online** status of the project turns orange with a warning icon in the project list.
+- A project error is created, and the project manager and the assistant project manager are notified by email.
+
+> Sampling does not resume on its own, even if the bounce percentage drops later. You must contact support@sampleninja.io and talk with us.
 
 If you run into this issue, there is something badly wrong with the imported panelists. Typically, these are:
 

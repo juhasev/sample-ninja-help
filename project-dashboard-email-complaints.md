@@ -8,6 +8,21 @@ This table shows who complained. A complaint means that the recipient has clicke
 
 Contact support@sampleninja.io if you are unsure how to rectify the situation.
 
+#### Complaint limit
+
+**Sample Ninja** stops sending sample to the project when too many recipients complain.
+
+- The limit is **1%** complaints of the invitations sent.
+- The limit is checked only after the project has sent more than **1,000** invitations. A small project can't hit it.
+
+When the limit is exceeded:
+
+- No more invitations are sent. The project stays **Online** so that anybody already invited can still finish the survey.
+- The **Online** status of the project turns orange with a warning icon in the project list.
+- A project error is created, and the project manager and the assistant project manager are notified by email.
+
+> Sampling does not resume on its own, even if the complaint percentage drops later. You must contact support@sampleninja.io and talk with us.
+
 > If you want to download all complaints, click on the top right corner of the window.
 
 > To copy individual panelist IDs, click on the round information button on each row.

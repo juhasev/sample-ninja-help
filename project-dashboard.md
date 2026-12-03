@@ -52,20 +52,22 @@ If you like, you can export the chart image or its data by clicking on **three d
 ### Statistics under chart  
 - **Number of initiations sent** This shows the total number of email invites.
 - **Delivered** shows the % of successfully delivered emails for the project.  If you mouse over it, the system will display “Number of Delivered”.
-- **Opened** Shows the number of opened invitations. This value is not 100% accurate and should be used for guidance only
-- **Bounced** shows the total number of bounced emails from those sent in that project. This is color-coded for instant recognition.
-  - Over 3.001%= Red
-  - Over 1.001-3%= Dark Orange
-  - 1% or less = Green  
+- **Panel unsubscriptions** shows the % of invited panelists who unsubscribed from the panel using the unsubscribe link in an email of this project. If you mouse over it, the system will display the number of unsubscriptions.
+- **Bounced (permanent)** and **Bounced (transient)** show the % of invitations that bounced. If you mouse over them, the system will display the number of bounces. These are color-coded for instant recognition:
+  - 2% or less = Green
+  - Over 2% = Yellow
+  - Over 4% = Dark Orange
+  - Over 7% = Red
 
-> If you project exceeds 7% complaint rate then **Sample Ninja** will automatically stop sending sample to your project. This will generate both a project error and notification sent to the project managers.
+> If permanent bounces exceed 20% of the invitations sent, once the project has sent more than 1,000 invitations, **Sample Ninja** will automatically stop sending sample to your project. This will generate both a project error and notification sent to the project managers.
 
-- **Complaints** shows the number of complaint emails sent to the SampleNinja email server regarding this project. This is color-coded for instant recognition:
-  - **Over 10 complaints**  Red
-  - **Under 1-10% complaints** Dark Orange
+- **Complaints** shows the % of invitations reported as spam. If you mouse over it, the system will display the number of complaints. This is color-coded for instant recognition:
   - **No complaints** Green
+  - **Any complaint** Yellow
+  - **Over 0.5% complaints** Dark Orange
+  - **1% or more complaints** Red
 
-> If your project exceeds the 1% complaint rate, then **Sample Ninja** will automatically stop sending samples to your project. Complaints are generated when the recipient flags your email as **SPAM**. This can happen if the recipient doesn't remember signing up or otherwise does not recognize your invitation. This will generate both a project error and notification sent to the project managers.
+> If your project exceeds the 1% complaint rate, once it has sent more than 1,000 invitations, **Sample Ninja** will automatically stop sending samples to your project. Complaints are generated when the recipient flags your email as **SPAM**. This can happen if the recipient doesn't remember signing up or otherwise does not recognize your invitation. This will generate both a project error and notification sent to the project managers.
 
 ### Redemption Points allocations for Panellists
 - **Total Revenue** Total redemption points allocated thus far for this project in the platform.
