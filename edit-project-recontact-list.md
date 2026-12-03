@@ -62,5 +62,5 @@ An 'Uploaded Sample' project can use quotas in the same way as an auto sampling 
 - Panelists on the list who have no answer for a quota variable cannot be placed in a quota and are not invited.
 - With quotas, the panel business rules and the quiet period apply to the uploaded list, the same as in an auto sampling project. A panelist on the list who does not pass the business rules is not invited.
 
-> If the list runs out of panelists for a quota before its target is met, review the quotas or upload more panelists. Sample Ninja raises a sampling alert on the project when this stalls it.
+> An 'Uploaded Sample' project never raises the out-of-sample alert, with or without quotas. If the list runs out of panelists for a quota before its target is met, the project stops inviting for that quota. Use **RUN FEASIBILITY** to check the list up front, and review the quotas or upload more panelists if a quota is not filling.
 

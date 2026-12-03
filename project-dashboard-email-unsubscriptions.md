@@ -7,4 +7,3 @@ This table shows who unsubscribed from project reminders. An unsubscription mean
 > To copy individual panelist IDs, click on the round information button on each row.
 
 > Unsubscribed panelists will not receive further emails related to this project.
-
