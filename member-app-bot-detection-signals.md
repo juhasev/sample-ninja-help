@@ -81,6 +81,32 @@ Who else does this: people on a virtual or remote desktop, and office computers 
 
 Registrations and project entries.
 
+#### Automation tool recognised
+
+A second opinion from BotD, an open source bot detection library that runs in the browser next to our own checks. It looks for the traces that automation tools and headless browsers leave behind and, when it finds one, names the tool it believes is in use. In **Latest flagged sessions** the name is shown on the signal, for example **Automation tool recognised: Headless chrome**. **Unknown** means it found traces of automation but could not tell which tool.
+
+It often comes together with **Browser reports automation** or **Headless browser**, because it reads some of the same markers. When it comes alone it has seen something our own checks do not look at.
+
+Who else does this: this is not measured yet. Some of its checks are guesses about what an ordinary browser looks like, so unusual browsers, browsers built into other apps and heavily customised browsers may raise it. It is shown as a weak signal until we know how often that happens.
+
+> BotD does not recognise browsers that are built to hide automation, and it does not recognise AI agents that use an ordinary browser. A registration without this signal can still be automated.
+
+> When BotD does not answer in time the page goes on without it and nothing is recorded for it.
+
+Registrations and project entries.
+
+#### Window larger than screen
+
+The browser window is bigger than the screen the browser says it is running on. On a real computer a window fits on the screen. A headless browser has no real screen: it makes up a small one and is then often told to open a larger window, so the two do not match.
+
+It is not checked on phones and tablets.
+
+Who else does this: someone who has stretched one browser window across two monitors.
+
+> A headless browser left at its default window size, or set up to report a matching screen, does not raise this.
+
+Registrations and project entries.
+
 #### Browser name mismatch
 
 Every browser tells its name twice: once to the web server with the request and once to the page itself. Normally the two are identical. Software that pretends to be another browser often changes one and forgets the other.
@@ -101,6 +127,7 @@ Registrations and project entries.
 
 - **Hidden instruction followed** An AI agent read the page and obeyed it. Nothing else needed.
 - **Hidden field filled** without the instruction: a form filling script.
-- **Browser reports automation** or **Headless browser**, often with **Answered instantly** and **Text without typing**: a scripted browser.
+- **Browser reports automation**, **Headless browser** or **Automation tool recognised**, often with **Answered instantly** and **Text without typing**: a scripted browser.
 - **Text without typing** alone, or with **Scripted typing or clicks**: almost always a person whose browser filled in the form.
 - **No graphics card** alone: most likely a person on a virtual desktop.
+- **Window larger than screen** alone: a headless browser that hides its other traces, or a person with a window across two monitors. Look at the IP address and at what the panelist did next.

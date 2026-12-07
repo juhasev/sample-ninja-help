@@ -6,32 +6,63 @@ Unlike the other reward partners, **Sample Ninja sends the Tremendous reward ema
 
 #### Before You Start
 
-You will need:
+You connect Tremendous from inside Sample Ninja. Sample Ninja takes you to Tremendous, you set up your account there, and Tremendous brings you back. There is nothing to copy or paste between the two.
 
-Sandbox account to try things out. You can create one out by visiting https://app.testflight.tremendous.com 
+Have these ready:
 
-OR
+- **Your company details.** Tremendous asks for your company name, trading name, company type, registration number, country, address and website so it can verify your business.
+- **A way to add money.** Rewards are paid from a balance you hold at Tremendous. You can fund it by bank transfer, wire or credit card.
+- **The right person.** Only a user who is allowed to create rewards can connect Tremendous. The **Configure** button is disabled for everyone else.
 
-A Tremendous account with a funded balance (**Tremendous dashboard → Billing**). Rewards are paid from this pre-funded balance.
+> One person does the whole setup from start to finish. Agree who that is before you begin.
 
-**Final step:** Create an API key, created in the Tremendous dashboard under **Team settings → Developers → API keys**.
+> A Tremendous account that was opened outside Sample Ninja cannot be connected. The account has to be created through **Connect with Tremendous**. If you already hold a balance in another Tremendous account, it must be transferred to the new account before you can use it for rewards.
 
-> Keep your API key secret. Anyone holding the key can send rewards from your balance. The key is stored encrypted and is never displayed again after saving — if you lose it, create a new one in the Tremendous dashboard and update the configuration.
+#### Connect Your Account
 
-#### Configure
+1. Go to **Rewards**, find the **Tremendous** card and click **Configure**.
+2. Choose the environment. Pick **Sandbox (testing)** to try things out with test money, or **Live (production)** to send real rewards.
+3. Click **Connect with Tremendous**. Sample Ninja takes you to Tremendous.
+4. At Tremendous, do three things: fill in your company details, accept the Tremendous terms and conditions, and add a payment method and fund your account.
+5. When you are done, Tremendous brings you back to the **Rewards** page in Sample Ninja.
+6. Tremendous now checks your company details. You do not need to do anything while you wait.
+7. When the check is done, the account connects on its own. Open **Configure** to confirm: it shows a green message saying the account is connected.
+8. Click **Manage Rewards** and choose the rewards you want to offer. See **Manage Rewards** below.
+9. Click **Enable** on the Tremendous card. Your panelists can now see the Tremendous rewards you chose.
 
-1. Click the **Configure** button on the Tremendous card.
-2. Select the environment: **Sandbox (testing)** or **Live (production)**.
-3. Paste your API key and click **Save**.
-4. Click **Enable** to make Tremendous rewards available to your panelists.
+When you come back from Tremendous, a message at the top of the page tells you where you are:
 
-Saving the configuration automatically downloads the Tremendous product catalog in the background. This normally takes under a minute.
+- **Tremendous account connected** — everything is ready. Click **Enable** when you want to start.
+- **The Tremendous account setup is not finished yet** — either you left Tremendous before finishing, or Tremendous is still checking your details. Open **Configure** to see which.
 
-To change the environment or replace the API key later, open Configure again and flip the **Replace credentials** switch. Leaving the switch off keeps your stored key unchanged.
+If you left Tremendous before you were done, open **Configure** and click **Continue setup** to go back and finish.
 
-> Sandbox mode connects to the Tremendous "testflight" environment where orders never draw real funds. The TestFlight environment is completely separate from your live account.
+#### Checking Where the Setup Stands
 
-> Do not use the sandbox mode in production. Sandbox rewards are not real and panelists would receive nothing of value.
+Open **Configure** at any time. The message in the dialog tells you what happens next:
+
+- **The Tremendous account setup is not finished** — you still have something to complete at Tremendous. Click **Continue setup**.
+- **Tremendous approved the account** — the check is done and the account is about to connect. Close the dialog and open it again in a moment.
+- **This account is connected** — you are finished. Rewards are ordered from this account.
+- **Tremendous did not approve this account** — contact Tremendous support to find out why. You can click **Start again** to begin a new setup.
+
+Only the person who started the setup can continue it. If somebody else has to take over, they open **Configure** and click **Start again**. This throws away the unfinished setup and starts a new one under their name.
+
+> The sandbox uses the Tremendous "testflight" environment, where nothing costs real money. It is completely separate from your live account.
+
+> Do not use the sandbox for a live panel. Sandbox rewards are not real and your panelists would receive nothing of value.
+
+> **Live (production)** cannot be selected while your panel is in simulation mode.
+
+#### Changing the Environment or the Account
+
+The environment cannot be changed while an account is connected. To move from sandbox to production, or to connect a different Tremendous account, open **Configure** and click **Connect again**.
+
+Connecting again drops the current connection:
+
+- Tremendous rewards are disabled until the new connection is complete. Click **Enable** again afterwards.
+- Do not retry held redemptions until the new connection is complete.
+- Rewards that are still pending at Tremendous cannot be completed from Sample Ninja if you connect a different Tremendous account. The confirmation dialog tells you how many there are. Wait for them to complete first if you can.
 
 #### Manage Rewards
 
@@ -98,8 +129,10 @@ To send it somewhere else, type an address into the **Enter alternate email** fi
 
 #### Troubleshooting
 
-- **"Failed to retrieve balance"** on the Tremendous card — the API key is invalid, was revoked, or belongs to the wrong environment (sandbox key with Live mode selected, or vice versa). Re-check the configuration.
-- **Catalog is empty** — the initial download may still be running; use the refresh button in the catalog dialog. If it stays empty, verify the API key.
+- **"Failed to retrieve balance"** on the Tremendous card — Sample Ninja could not read the balance from Tremendous. Reload the Rewards page first, because Tremendous may have been unavailable for a moment. If the message stays, open **Configure** and check that the account is still connected. If it is, contact support.
+- **Catalog is empty** — use the refresh button in the catalog dialog. If it stays empty, open **Configure** and check that the account is connected.
+- **"Tremendous Connect is not available for this environment"** in the Configure dialog — the environment you selected is not set up for your panel yet. Contact support.
+- **"... started the Tremendous setup. Only that administrator can continue it."** — another administrator began the setup. Ask them to finish it, or click **Start again** to discard their setup and run it yourself.
 - **Redemptions stuck in soft-failed state** — usually an empty balance or a temporary Tremendous outage. The notification you received names the cause and the fix. Retry from the Redemptions screen once resolved.
 - **Panelist did not receive the reward email** — check the address on their profile and ask them to look in their spam folder, then resend. The reward email is sent by your panel, so it follows the same delivery and bounce handling as your other panel emails.
 - **"This reward was delivered by Tremendous itself and has no redemption link"** when resending — that reward was issued before Sample Ninja took over the reward email, so there is no link to regenerate. Issue the panelist a new reward instead.
