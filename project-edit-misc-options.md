@@ -6,6 +6,8 @@ These settings control optional project behaviour and are found in two places:
 ### Publish to anyone who qualifies
 This setting publishes the project in the Member's App and related APIs powering custom communities. The project will be visible as long as the panelist meets the qualifications and quotas.
 
+> This setting is not available for 'Uploaded Sample' projects. They are only shown in the Member's App to panelists who have been invited from the uploaded list.
+
 ### Disable email invitations
 You may use this option in some special cases, such as when you use the **Publish to anyone who qualifies** option above. 
 
