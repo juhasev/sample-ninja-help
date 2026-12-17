@@ -32,7 +32,9 @@ https://mysurvey.com?id=58d477ce-a23f-420c-a148-816dddf024af&session=610fbafb-e8
 - A project can have up to 20 uploaded parameters, and each value can be up to 255 characters long.
 - Values are kept exactly as they are in the file, so leading zeros (for example in zip codes or passcodes) are preserved.
 - The uploaded parameters are included when the survey link is hashed.
-- Uploading another CSV file with different columns adds those columns to the project. Values of panelists that were already saved cannot be changed.
+- Uploading another CSV file with different columns adds those columns to the project.
+- To change the values of panelists who are already on the project, upload them again with the new values and click **UPDATE**. Columns that are not in the new file, and empty cells, keep the values that were saved earlier.
+- Panelists who have already started the survey keep the values they were sent to the survey with. After the upload, **URL params not changed** shows how many there are, and **SHOW NOT CHANGED** lists them.
 
 The **URL PARAMS** column of the panelist list shows how many values each panelist has; hover over the number to see them. The values are also shown in the project participants list and in the participant export, one column per parameter.
 
