@@ -10,7 +10,7 @@ The quality events are used to calculate a quality score for each panelist, rang
 A quality event is triggered if the panelist is reconciled in a project or returned to Sample Ninja with the status "quality." You should always reconcile your projects to catch repeat offenders easily.
 
 #### Speeding
-A speeding event is triggered when a panelist completes a survey too fast. The speeding threshold is set in the panel settings. Suppose we have a project where the estimated LOI is set to 10 minutes. If the speeding threshold is set to 50%, any panelist who completes the project in under 5 minutes will be flagged. If a panelist completes the project in less than 1% of the LOI the panelist is flagged with **Link Manipulation** event.
+A speeding event is triggered when a panelist completes a survey too fast. The speeding threshold is set in the panel settings. Suppose we have a project where the estimated LOI is set to 10 minutes. If the speeding threshold is set to 50%, any panelist who completes the project in under 5 minutes will be flagged. If the project does not use exit link hashing and a panelist completes it in less than 5% of the LOI (never less than 30 seconds), the panelist is flagged with a **Link Manipulation** event instead. The session is then recorded with the status **Security** and the panelist earns no reward.
 
 ### Scores
 

@@ -26,7 +26,18 @@ Panelist is out of country.
 Impossible location change for example LA to New York in 2 hours.
 
 #### LINK MANIPULATION
-Panelist has potentially engaged in link manipulation. This security event can triggered if link hash validation fails or panelist completes a project under 5% of estimated project LOI.
+Panelist has potentially engaged in link manipulation, meaning they returned from a survey with a link they changed or built themselves instead of the one the survey gave them. The event is triggered in two cases:
+
+- **The project uses exit link hashing** and the panelist returns with a link whose hash is missing or wrong.
+- **The project does not use exit link hashing** and the panelist returns as completed in under 5% of the estimated project LOI. The limit is never shorter than 30 seconds: with a 15 minute LOI it is 45 seconds, with a 5 minute LOI it is 30 seconds.
+
+In both cases the session is recorded with the status **Security**. The panelist earns no reward, and the session is not counted as a complete in the project or its quotas.
+
+The timing check is not run for projects with an LOI of one minute, for test links, for outcomes that the survey platform reports through the API, or while you are logged in to the admin site in the same browser.
+
+> The timing check only catches a panelist who returns too fast. A panelist who waits before calling the complete link is not caught by it. If your survey platform can sign its redirect back to the panel, turn on exit link hashing under **Edit Project -> Survey Links -> Exit links**. That is the only reliable protection against fake completes.
+
+> Set the project LOI as accurately as you can. If the LOI is set much longer than the survey really takes, a genuine panelist who finishes quickly can be flagged and lose the reward.
 
 #### REFER FRIEND
 Refer a friend error or potential abuse. Multiple checks are run for example if we detect that panelist referred themself with a new email or is otherwise attempting to create multiple accounts.
